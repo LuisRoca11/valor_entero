@@ -1,0 +1,14 @@
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\bin\Debug\net8.0\valor_entero.exe
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\bin\Debug\net8.0\valor_entero.deps.json
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\bin\Debug\net8.0\valor_entero.runtimeconfig.json
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\bin\Debug\net8.0\valor_entero.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\bin\Debug\net8.0\valor_entero.pdb
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.AssemblyInfoInputs.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.AssemblyInfo.cs
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.csproj.CoreCompileInputs.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\refint\valor_entero.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.pdb
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\valor_entero.genruntimeconfig.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\valor_entero\obj\Debug\net8.0\ref\valor_entero.dll
